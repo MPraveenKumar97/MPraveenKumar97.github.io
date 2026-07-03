@@ -249,6 +249,19 @@ p{
 
 }
 
+.section-title{
+    font-size:var(--fs-h2);
+    font-weight:700;
+    line-height:1.15;
+}
+
+.section-subtitle{
+    color:var(--accent-color);
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+}
+
 /*==================================================================
     ACCESSIBILITY
 ==================================================================*/
@@ -446,7 +459,7 @@ p{
     HERO
 ==================================================================*/
 
-/* Hero CSS will be added here later if required*/ 
+/* Hero CSS will be added here */ 
 
 /*==================================================================
     ABOUT
