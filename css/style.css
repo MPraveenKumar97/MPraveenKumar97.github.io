@@ -230,88 +230,6 @@ p{
 }
 
 /*==================================================================
-    BUTTONS
-==================================================================*/
-
-.btn-custom{
-
-    display:inline-flex;
-
-    align-items:center;
-
-    justify-content:center;
-
-    min-width:200px;
-
-    min-height:56px;
-
-    padding:0 2rem;
-
-    border-radius:var(--radius-pill);
-
-    font-family:var(--heading-font);
-
-    font-size:.96rem;
-
-    font-weight:600;
-
-    transition:
-
-        background-color var(--transition-base),
-
-        color var(--transition-base),
-
-        border-color var(--transition-base),
-
-        transform var(--transition-base),
-
-        box-shadow var(--transition-base);
-
-}
-
-.btn-custom--primary{
-
-    background:var(--accent-color);
-
-    color:#111;
-
-    border:2px solid var(--accent-color);
-
-}
-
-.btn-custom--primary:hover{
-
-    color:#111;
-
-    background:var(--accent-hover);
-
-    transform:translateY(-2px);
-
-    box-shadow:var(--shadow-md);
-
-}
-
-.btn-custom--outline{
-
-    background:transparent;
-
-    color:var(--text-color);
-
-    border:2px solid rgba(255,255,255,.10);
-
-}
-
-.btn-custom--outline:hover{
-
-    border-color:var(--accent-color);
-
-    background:rgba(255,189,57,.05);
-
-    transform:translateY(-2px);
-
-}
-
-/*==================================================================
     UTILITIES
 ==================================================================*/
 
@@ -424,6 +342,95 @@ p{
     color:#111;
 
 }
+
+
+/*==================================================================
+    COMPONENTS
+==================================================================*/
+
+
+/*==================================================================
+    BUTTONS
+==================================================================*/
+
+.btn-custom{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    min-width:200px;
+
+    min-height:56px;
+
+    padding:0 2rem;
+
+    border-radius:var(--radius-pill);
+
+    font-family:var(--heading-font);
+
+    font-size:.96rem;
+
+    font-weight:600;
+
+    transition:
+
+        background-color var(--transition-base),
+
+        color var(--transition-base),
+
+        border-color var(--transition-base),
+
+        transform var(--transition-base),
+
+        box-shadow var(--transition-base);
+
+}
+
+.btn-custom--primary{
+
+    background:var(--accent-color);
+
+    color:#111;
+
+    border:2px solid var(--accent-color);
+
+}
+
+.btn-custom--primary:hover{
+
+    color:#111;
+
+    background:var(--accent-hover);
+
+    transform:translateY(-2px);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.btn-custom--outline{
+
+    background:transparent;
+
+    color:var(--text-color);
+
+    border:2px solid rgba(255,255,255,.10);
+
+}
+
+.btn-custom--outline:hover{
+
+    border-color:var(--accent-color);
+
+    background:rgba(255,189,57,.05);
+
+    transform:translateY(-2px);
+
+}
+
 /*==================================================================
     NAVIGATION
 ==================================================================*/
@@ -781,5 +788,12 @@ p{
         height:40px;
 
     }
+
+
+    /*==================================================================
+    HERO
+==================================================================*/
+
+/* Hero CSS will be added here */
 
 }
