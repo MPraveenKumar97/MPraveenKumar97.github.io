@@ -112,6 +112,11 @@ html{
     box-sizing:inherit;
 }
 
+*{
+    margin:0;
+    padding:0;
+}
+
 html{
 
     scroll-behavior:smooth;
@@ -133,6 +138,8 @@ body{
     line-height:1.7;
 
     overflow-x:hidden;
+
+    isolation:isolate;
 
     text-rendering:optimizeLegibility;
 
